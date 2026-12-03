@@ -1,0 +1,15 @@
+/* Areas-served band. Loaded only by the home page and the service pages,
+   so nothing else on the site can be affected by a change here. */
+
+/* The hero's small top line is now the h1. It keeps the kicker's own look by
+   cloning the kicker's size and killing the h1 default margin, rather than by
+   a second opinion about what a kicker should look like. */
+h1.kicker{margin:0 0 .9rem;font-size:.8rem;line-height:1.4}
+.areas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;margin-top:2rem}
+.areas-col{background:#fff;border:1px solid #e3e5e9;border-radius:10px;padding:1.35rem 1.4rem}
+.areas-col h3{font-family:Oswald,sans-serif;font-weight:600;text-transform:uppercase;font-size:1rem;letter-spacing:.04em;margin:0 0 .6rem}
+.areas-col ul{list-style:none;margin:0;padding:0}
+.areas-col li{font-size:.95rem;line-height:1.75;color:#4a4e57}
+.areas-note{margin-top:1.6rem;font-size:.95rem;color:#4a4e57}
+.section.alt .areas-col{background:#fafbfc}
+@media (max-width:620px){.areas-grid{grid-template-columns:1fr;margin-top:1.5rem}}
